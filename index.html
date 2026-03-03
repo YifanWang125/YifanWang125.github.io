@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yifan Wang — Product Manager</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color: #2d2d2d; line-height: 1.65; background: #fafafa; }
+        a { color: #4a6cf7; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+        header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #fff; padding: 56px 0 44px; }
+        .header-inner { display: flex; align-items: center; gap: 40px; }
+        .header-text { flex: 1; }
+        .avatar { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid rgba(255,255,255,0.35); box-shadow: 0 4px 20px rgba(0,0,0,0.3); flex-shrink: 0; }
+        header h1 { font-size: 2.1em; font-weight: 700; letter-spacing: -0.5px; }
+        header .subtitle { font-size: 1.15em; color: #a8b4e0; margin-top: 4px; }
+        header .contact-row { margin-top: 16px; font-size: 0.92em; color: #c0c8e8; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+
+        main { padding: 8px 0 48px; }
+        section { padding: 36px 0; border-bottom: 1px solid #e8e8ec; }
+        section:last-child { border-bottom: none; }
+        h2 { font-size: 1.25em; color: #1a1a2e; margin-bottom: 20px; letter-spacing: 0.3px; text-transform: uppercase; font-weight: 700; }
+
+        .about p { font-size: 1.02em; color: #444; }
+
+        .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin-top: 24px; }
+        .metric { background: #fff; border: 1px solid #e8e8ec; border-radius: 10px; padding: 18px 16px; text-align: center; }
+        .metric-value { font-size: 1.6em; font-weight: 800; color: #1a1a2e; }
+        .metric-label { font-size: 0.82em; color: #777; margin-top: 4px; line-height: 1.35; }
+
+        .job { margin-bottom: 30px; }
+        .job:last-child { margin-bottom: 0; }
+        .job-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 4px; }
+        .job-title { font-weight: 700; font-size: 1.02em; }
+        .job-date { font-size: 0.88em; color: #888; white-space: nowrap; }
+        .job-company { font-size: 0.95em; color: #666; margin-bottom: 8px; }
+        .job ul { padding-left: 20px; color: #444; }
+        .job li { margin-bottom: 5px; font-size: 0.95em; }
+
+        .edu-item { margin-bottom: 16px; }
+        .edu-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; }
+        .edu-school { font-weight: 700; }
+        .edu-date { font-size: 0.88em; color: #888; }
+        .edu-detail { color: #555; font-size: 0.95em; margin-top: 2px; }
+
+        .skill-group { margin-bottom: 20px; }
+        .skill-group:last-child { margin-bottom: 0; }
+        .skill-group-title { font-size: 0.85em; font-weight: 700; color: #888; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 10px; }
+        .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+        .tag { background: #eef0f7; color: #3a3a5c; padding: 5px 14px; border-radius: 20px; font-size: 0.88em; }
+
+        .lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+        .lang-card { background: #fff; border: 1px solid #e8e8ec; border-radius: 8px; padding: 14px 18px; }
+        .lang-name { font-weight: 700; font-size: 0.98em; }
+        .lang-level { color: #666; font-size: 0.9em; margin-top: 2px; }
+
+        .interests-list { padding-left: 20px; color: #444; font-size: 0.95em; }
+        .interests-list li { margin-bottom: 5px; }
+
+        footer { text-align: center; padding: 28px 0; font-size: 0.85em; color: #aaa; border-top: 1px solid #e8e8ec; }
+
+        @media (max-width: 600px) {
+            header { padding: 40px 0 32px; }
+            .header-inner { flex-direction: column-reverse; text-align: center; gap: 20px; }
+            .avatar { width: 110px; height: 110px; }
+            header h1 { font-size: 1.6em; }
+            header .contact-row { justify-content: center; }
+            .job-head { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="header-inner">
+            <div class="header-text">
+                <h1>Yifan Wang</h1>
+                <p class="subtitle">Product Manager &amp; Engineer</p>
+                <div class="contact-row">
+                    <span>Osaka, Japan</span>
+                    <span>ivanwang125@gmail.com</span>
+                </div>
+            </div>
+            <img src="avatar-cropped.jpg" alt="Yifan Wang" class="avatar">
+        </div>
+    </div>
+</header>
+
+<main class="container">
+
+<section class="about">
+    <h2>About</h2>
+    <p>I design and build products that solve complex business problems. With a Robotics Engineering degree from Purdue and 5+ years of hands-on product management across fintech, gaming, and compliance, I bring both technical depth and product intuition to every project. Currently based in Osaka, Japan, working on AI-driven product development and business strategy. Trilingual in Chinese, English, and Japanese — deeply passionate about language learning and cross-cultural technology.</p>
+    <div class="metrics">
+        <div class="metric">
+            <div class="metric-value">10+</div>
+            <div class="metric-label">Products Designed<br>&amp; Delivered</div>
+        </div>
+        <div class="metric">
+            <div class="metric-value">500+</div>
+            <div class="metric-label">Fraud Cases<br>Prevented</div>
+        </div>
+        <div class="metric">
+            <div class="metric-value">1.6M+</div>
+            <div class="metric-label">User Growth<br>Supported</div>
+        </div>
+        <div class="metric">
+            <div class="metric-value">99.5%</div>
+            <div class="metric-label">Service Availability<br>Achieved</div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Experience</h2>
+
+    <div class="job">
+        <div class="job-head">
+            <span class="job-title">Product Development Engineer</span>
+            <span class="job-date">Aug 2025 — Present</span>
+        </div>
+        <div class="job-company">UST Solutions Inc. · Osaka, Japan</div>
+        <ul>
+            <li>Own the end-to-end design and development of internal products — from requirement analysis and prototyping to implementation and release — bridging product thinking with engineering execution.</li>
+            <li>Lead AI product research: evaluate emerging models and tools, design proof-of-concept prototypes, and drive integration into existing platforms to enhance automation and user experience.</li>
+            <li>Conduct market and competitive analysis to identify new business opportunities; synthesize findings into strategic proposals and present actionable roadmaps to senior management.</li>
+            <li>Collaborate across engineering, sales, and operations teams to align product iterations with real user feedback and business KPIs.</li>
+            <li>Upgrade and maintain legacy internal systems, improving stability and reducing manual operational overhead.</li>
+        </ul>
+    </div>
+
+    <div class="job">
+        <div class="job-head">
+            <span class="job-title">Consultant — Product Manager</span>
+            <span class="job-date">Oct 2024 — Jul 2025</span>
+        </div>
+        <div class="job-company">Hashkey Digital Asset Group Limited · Beijing, China</div>
+        <ul>
+            <li>Led the design and delivery of a comprehensive risk management platform for a licensed digital-asset exchange, owning the full product roadmap and lifecycle across multiple modules.</li>
+            <li>Built the <strong>Risk Rule Engine</strong> with dynamic attack-defense capabilities and the <strong>Feature Platform</strong> for on-the-fly computation of analyst-defined metrics (e.g., device login frequency over rolling windows), feeding real-time signals into the rule engine for adaptive risk decisions.</li>
+            <li>Designed the <strong>Risk Gateway</strong> as a unified integration layer connecting external compliance vendors with internal systems, and shipped <strong>On-Chain Monitoring</strong> for automated blockchain transaction surveillance and alerting.</li>
+            <li>Developed <strong>Case Management</strong> and <strong>Link Analysis</strong> modules — leveraging multi-dimensional tagging and data mining to correlate seemingly unrelated events, surface hidden fraud networks, and accelerate investigations. Built <strong>Namelist Management</strong> covering blacklist, whitelist, and greylist with automated rule-driven maintenance.</li>
+            <li>Extensively applied AI tools across the product development workflow — from requirement analysis and PRD drafting to prototyping and data modeling — significantly accelerating delivery speed and enabling this level of output within a compact timeline.</li>
+            <li>Collaborated cross-departmentally to investigate risk events, proactively updating risk rules, policies, and product features. Reported product progress and risk insights to the Head of Risk regularly.</li>
+        </ul>
+    </div>
+
+    <div class="job">
+        <div class="job-head">
+            <span class="job-title">Product Manager</span>
+            <span class="job-date">Apr 2022 — Oct 2024</span>
+        </div>
+        <div class="job-company">Pagsmile Ltd. · Beijing, China</div>
+        <ul>
+            <li>Managed cross-functional teams and stakeholder communication, overseeing product development from inception to launch in an agile environment.</li>
+            <li>Designed and shipped a <strong>Reseller Platform</strong> with visual reports, asset management, and commission-fee calculation.</li>
+            <li>Designed and shipped an <strong>Onboarding Platform</strong> integrating Salesforce CRM and internal systems, providing clients a smooth, customizable onboarding flow.</li>
+            <li>Designed and shipped a comprehensive <strong>Compliance System</strong> — customer review, name screening, CDD, EDD, CRA, AML rule engine, transaction monitoring, and four-eye approval control — connected with LNRS, Comply Radar, and other third-party vendors.</li>
+            <li>Identified and prevented 500+ fraud cases through regular risk analysis.</li>
+            <li>Built a data warehouse with Amazon Redshift; handled ETL, SQL scripting, and PowerBI reporting.</li>
+            <li>Participated as tech expert in HK MSO license renewal, Luxembourg EMI license application, Brazil PI license application, and ISO 27001 certification.</li>
+            <li>Automated and optimized cross-border remittance procedures for Brazil with the finance team.</li>
+        </ul>
+    </div>
+
+    <div class="job">
+        <div class="job-head">
+            <span class="job-title">Platform Product Manager</span>
+            <span class="job-date">Mar 2021 — Mar 2022</span>
+        </div>
+        <div class="job-company">Tuyoo Games · Beijing, China</div>
+        <ul>
+            <li>Reconstructed an enterprise-level <strong>Mobile Advertising Attribution System</strong> supporting 12 game products and 17 media platforms.</li>
+            <li>Launched a <strong>Streaming Data System</strong> supporting management and reporting for 4,000+ streamers across 3 platforms.</li>
+            <li>Improved attribution-system service availability to 99.5% within 3 months through data analysis and iterative optimization.</li>
+            <li>Delivered customized marketing features that helped the marketing team acquire 1.6M+ new users.</li>
+        </ul>
+    </div>
+
+    <div class="job">
+        <div class="job-head">
+            <span class="job-title">Algorithm Engineer — Computer Vision</span>
+            <span class="job-date">Nov 2020 — Mar 2021</span>
+        </div>
+        <div class="job-company">Fnaiot Ltd. · Nanjing, China</div>
+        <ul>
+            <li>Trained and improved a facial-detection model to 95% accuracy for stadium surveillance scenarios.</li>
+            <li>Developed a motion-detection model achieving 90% accuracy in the same domain.</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <div class="edu-item">
+        <div class="edu-head">
+            <span class="edu-school">Purdue University</span>
+            <span class="edu-date">Sep 2016 — Aug 2020</span>
+        </div>
+        <p class="edu-detail">Bachelor of Science — Robotics Engineering Technology</p>
+        <p class="edu-detail">Minor: Electrical Engineering Technology &amp; Mechatronics</p>
+        <p class="edu-detail">Dean's List — 2017 Fall &amp; 2018 Fall Semester</p>
+    </div>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <div class="skill-group">
+        <div class="skill-group-title">Product &amp; Design</div>
+        <div class="tags">
+            <span class="tag">Product Roadmap</span>
+            <span class="tag">Agile / Scrum</span>
+            <span class="tag">UX Design</span>
+            <span class="tag">User Research</span>
+            <span class="tag">Axure RP</span>
+            <span class="tag">Figma</span>
+        </div>
+    </div>
+    <div class="skill-group">
+        <div class="skill-group-title">Data &amp; Analytics</div>
+        <div class="tags">
+            <span class="tag">Data Analysis</span>
+            <span class="tag">SQL / MySQL</span>
+            <span class="tag">AWS Redshift</span>
+            <span class="tag">PowerBI</span>
+            <span class="tag">Tableau</span>
+            <span class="tag">AWS QuickSight</span>
+        </div>
+    </div>
+    <div class="skill-group">
+        <div class="skill-group-title">Engineering &amp; AI</div>
+        <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">AI / LLM Integration</span>
+            <span class="tag">Computer Vision</span>
+            <span class="tag">ETL Pipelines</span>
+            <span class="tag">REST APIs</span>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Languages</h2>
+    <div class="lang-grid">
+        <div class="lang-card">
+            <div class="lang-name">Chinese</div>
+            <div class="lang-level">Native</div>
+        </div>
+        <div class="lang-card">
+            <div class="lang-name">English</div>
+            <div class="lang-level">Fluent</div>
+        </div>
+        <div class="lang-card">
+            <div class="lang-name">Japanese</div>
+            <div class="lang-level">Intermediate · Preparing for JLPT N1</div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Interests</h2>
+    <ul class="interests-list">
+        <li>Lifelong language learner — navigating daily life and work across Chinese, English, and Japanese has given me a firsthand understanding of how people acquire languages and where tools can genuinely help.</li>
+        <li>Fascinated by cross-cultural communication; having lived in China, the US, and Japan, I enjoy discovering how different cultures shape the way people think, work, and express ideas.</li>
+        <li>Basketball and rock music.</li>
+    </ul>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Yifan Wang</p>
+</footer>
+
+</body>
+</html>
